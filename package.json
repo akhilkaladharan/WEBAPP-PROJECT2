@@ -1,0 +1,23 @@
+{
+  "name": "webapp-project2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akhilkaladharan/WEBAPP-PROJECT2.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/akhilkaladharan/WEBAPP-PROJECT2/issues"
+  },
+  "homepage": "https://github.com/akhilkaladharan/WEBAPP-PROJECT2#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {},
+  "description": ""
+}
